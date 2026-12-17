@@ -24,8 +24,8 @@
       {
         "id": "cfp",
         "label": "CFP",
-        "url": "",
-        "active": false
+        "url": "https://sessionize.com/cloud-native-days-italy-2027",
+        "active": true
       },
       {
         "id": "telegram",
@@ -229,20 +229,20 @@
     "description": ""
   },
   "proposal": {
-    "startDate": "2026-07-15T00:00:00",
-    "endDate": "2027-03-31T23:59:59",
-    "url": "",
+    "startDate": "2026-12-11T10:00:00",
+    "endDate": "2027-03-07T11:59:00",
+    "url": "https://sessionize.com/cloud-native-days-italy-2027",
     "agendaUrl": "/agenda",
     "rollingSelectionText": "We evaluate proposals as they are submitted. Submitting early increases your chances of being selected as one of our first speakers!",
     "topics": [
-      "Kubernetes",
-      "Platform Engineering",
+      "Artificial Intelligence (AI) and MLOPS",
+      "Developer Experience / Platform Engineering",
+      "Cloud Native Security",
+      "Private Cloud / Sovereign Cloud",
       "Observability",
-      "Security",
-      "GitOps",
-      "AI & Cloud Native",
-      "Open Source",
-      "Community"
+      "Site Reliability Engineering",
+      "Legal and Policies",
+      "FinOps / Green Software"
     ]
   },
   "agendaGlance": {
